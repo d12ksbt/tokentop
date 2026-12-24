@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 556" width="920" height="556" role="img" aria-label="tokentop terminal UI demo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#161b22" />
+      <stop offset="100%" stop-color="#1c2331" />
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace; font-size: 13px; }
+      .title-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12.5px; fill: #8b949e; }
+      .bold { font-weight: 700; }
+      .dim { fill: #7d8590; }
+      .border { stroke: #30363d; fill: none; stroke-width: 1; }
+      .cyan { fill: #58d5f7; }
+      .green { fill: #3fb950; }
+      .yellow { fill: #e3b341; }
+      .red { fill: #f85149; }
+      .magenta { fill: #d2a8ff; }
+      .blue { fill: #79c0ff; }
+      .white { fill: #e6edf3; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes shimmerBar {
+        0%, 100% { width: 66px; }
+        50% { width: 72px; }
+      }
+      @keyframes shimmerBar2 {
+        0%, 100% { width: 38px; }
+        50% { width: 44px; }
+      }
+      .pulse { animation: pulseDot 1.6s ease-in-out infinite; }
+      .bar-anim-1 { animation: shimmerBar 3.2s ease-in-out infinite; }
+      .bar-anim-2 { animation: shimmerBar2 4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Terminal Window -->
+  <rect x="0" y="0" width="920" height="556" rx="12" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.2" />
+
+  <!-- macOS Titlebar -->
+  <path d="M 12 0 H 908 A 12 12 0 0 1 920 12 V 36 H 0 V 12 A 12 12 0 0 1 12 0 Z" fill="url(#titleGrad)" />
+  <line x1="0" y1="36" x2="920" y2="36" stroke="#30363d" stroke-width="1" />
+  <circle cx="22" cy="18" r="6" fill="#ff5f56" />
+  <circle cx="42" cy="18" r="6" fill="#ffbd2e" />
+  <circle cx="62" cy="18" r="6" fill="#27c93f" />
+  <text x="460" y="22" text-anchor="middle" class="title-text">tokentop --demo --budget 10 — zsh — 104×34</text>
+
+  <!-- Top Status Bar -->
+  <text x="20" y="64" class="mono bold cyan">⚡ tokentop</text>
+  <text x="114" y="64" class="mono dim">v0.1.0</text>
+  <text x="172" y="64" class="mono bold magenta">[DEMO]</text>
+  <circle cx="242" cy="59.5" r="4.5" fill="#3fb950" class="pulse" />
+  <text x="254" y="64" class="mono dim">4 live</text>
+
+  <text x="530" y="64" class="mono dim">Today:</text>
+  <text x="582" y="64" class="mono bold white">$3.26</text>
+  <text x="630" y="64" class="mono dim">│</text>
+  <text x="646" y="64" class="mono dim">30d:</text>
+  <text x="682" y="64" class="mono bold white">$3.58</text>
+  <text x="730" y="64" class="mono dim">│</text>
+  <text x="746" y="64" class="mono dim">Budget:</text>
+  <rect x="806" y="54" width="56" height="10" rx="2" fill="#21262d" />
+  <rect x="806" y="54" width="19" height="10" rx="2" fill="#3fb950" />
+  <text x="869" y="64" class="mono bold green">33%</text>
+
+  <!-- Overview Panel -->
+  <rect x="18" y="80" width="884" height="74" rx="6" class="border" />
+  <rect x="30" y="72" width="76" height="16" fill="#0e1219" />
+  <text x="36" y="84" class="mono bold cyan">Overview</text>
+  <rect x="612" y="72" width="276" height="16" fill="#0e1219" />
+  <text x="618" y="84" class="mono dim">period:all  filter:all  sort:recent</text>
+
+  <text x="34" y="109" class="mono dim">Tokens:</text>
+  <text x="95" y="109" class="mono bold white">1.52M</text>
+  <text x="142" y="109" class="mono dim">(in 628.9k · out 119.4k · cache 733.6k)</text>
+  <text x="486" y="109" class="mono dim">Cache Hit:</text>
+  <text x="572" y="109" class="mono bold green">54%</text>
+  <text x="605" y="109" class="mono dim">(saved $2.20)</text>
+
+  <text x="34" y="136" class="mono dim">Sessions:</text>
+  <text x="110" y="136" class="mono bold white">6</text>
+  <text x="124" y="136" class="mono dim">(145 reqs)</text>
+  <text x="234" y="136" class="mono dim">Burn:</text>
+  <text x="278" y="136" class="mono bold yellow">$0.72/hr</text>
+  <text x="372" y="136" class="mono dim">Activity:</text>
+  <!-- Sparkline bars -->
+  <g transform="translate(450, 122)">
+    <rect x="0" y="11" width="6" height="4" rx="1" fill="#58d5f7" opacity="0.6" />
+    <rect x="9" y="13" width="6" height="2" rx="1" fill="#58d5f7" opacity="0.45" />
+    <rect x="18" y="12" width="6" height="3" rx="1" fill="#58d5f7" opacity="0.5" />
+    <rect x="27" y="10" width="6" height="5" rx="1" fill="#58d5f7" opacity="0.65" />
+    <rect x="36" y="9" width="6" height="6" rx="1" fill="#58d5f7" opacity="0.7" />
+    <rect x="45" y="11" width="6" height="4" rx="1" fill="#58d5f7" opacity="0.6" />
+    <rect x="54" y="8" width="6" height="7" rx="1" fill="#58d5f7" opacity="0.75" />
+    <rect x="63" y="6" width="6" height="9" rx="1" fill="#58d5f7" opacity="0.8" />
+    <rect x="72" y="9" width="6" height="6" rx="1" fill="#58d5f7" opacity="0.7" />
+    <rect x="81" y="7" width="6" height="8" rx="1" fill="#58d5f7" opacity="0.8" />
+    <rect x="90" y="5" width="6" height="10" rx="1" fill="#58d5f7" opacity="0.85" />
+    <rect x="99" y="8" width="6" height="7" rx="1" fill="#58d5f7" opacity="0.75" />
+    <rect x="108" y="4" width="6" height="11" rx="1" fill="#58d5f7" opacity="0.9" />
+    <rect x="117" y="6" width="6" height="9" rx="1" fill="#58d5f7" opacity="0.85" />
+    <rect x="126" y="3" width="6" height="12" rx="1" fill="#58d5f7" opacity="0.95" />
+    <rect x="135" y="1" width="6" height="14" rx="1" fill="#58d5f7" class="pulse" />
+  </g>
+
+  <!-- Main Sessions Panel -->
+  <rect x="18" y="170" width="884" height="218" rx="6" class="border" />
+  <rect x="30" y="162" width="204" height="16" fill="#0e1219" />
+  <text x="36" y="174" class="mono bold cyan">AI Agents &amp; Local Models</text>
+  <rect x="796" y="162" width="94" height="16" fill="#0e1219" />
+  <text x="802" y="174" class="mono dim">6 sessions</text>
+
+  <!-- Table Header -->
+  <text x="52" y="198" class="mono dim">TOOL</text>
+  <text x="172" y="198" class="mono dim">MODEL</text>
+  <text x="372" y="198" class="mono dim">STATE</text>
+  <text x="454" y="198" class="mono dim">CONTEXT</text>
+  <text x="694" y="198" text-anchor="end" class="mono dim">IN / OUT</text>
+  <text x="786" y="198" text-anchor="end" class="mono dim">COST</text>
+  <text x="884" y="198" text-anchor="end" class="mono dim">UPDATED</text>
+  <line x1="28" y1="206" x2="892" y2="206" stroke="#21262d" stroke-width="1" />
+
+  <!-- Row 1 (Selected) -->
+  <rect x="24" y="212" width="872" height="26" rx="4" fill="#1f2937" />
+  <text x="34" y="230" class="mono bold cyan">▸</text>
+  <text x="52" y="230" class="mono yellow">claude-code</text>
+  <text x="172" y="230" class="mono white">claude-sonnet-4-6</text>
+  <text x="372" y="230" class="mono green">● LIVE</text>
+  <rect x="454" y="220" width="100" height="10" rx="2" fill="#111827" />
+  <rect x="454" y="220" width="66" height="10" rx="2" fill="#e3b341" class="bar-anim-1" />
+  <text x="562" y="230" class="mono yellow">66%</text>
+  <text x="694" y="230" text-anchor="end" class="mono dim">51.1k/12.6k</text>
+  <text x="786" y="230" text-anchor="end" class="mono bold white">$0.48</text>
+  <text x="884" y="230" text-anchor="end" class="mono dim">just now</text>
+
+  <!-- Row 2 -->
+  <text x="52" y="258" class="mono magenta">ollama</text>
+  <text x="172" y="258" class="mono white">qwen2.5-coder:14b</text>
+  <text x="372" y="258" class="mono green">● LIVE</text>
+  <rect x="454" y="248" width="100" height="10" rx="2" fill="#21262d" />
+  <rect x="454" y="248" width="37" height="10" rx="2" fill="#3fb950" />
+  <text x="562" y="258" class="mono green">37%</text>
+  <text x="694" y="258" text-anchor="end" class="mono dim">65.5k/15.3k</text>
+  <text x="786" y="258" text-anchor="end" class="mono dim">$0.00</text>
+  <text x="884" y="258" text-anchor="end" class="mono dim">just now</text>
+
+  <!-- Row 3 -->
+  <text x="52" y="286" class="mono green">codex-cli</text>
+  <text x="172" y="286" class="mono white">gpt-5</text>
+  <text x="372" y="286" class="mono green">● LIVE</text>
+  <rect x="454" y="276" width="100" height="10" rx="2" fill="#21262d" />
+  <rect x="454" y="276" width="38" height="10" rx="2" fill="#3fb950" class="bar-anim-2" />
+  <text x="562" y="286" class="mono green">38%</text>
+  <text x="694" y="286" text-anchor="end" class="mono dim">98.7k/19.0k</text>
+  <text x="786" y="286" text-anchor="end" class="mono bold white">$0.33</text>
+  <text x="884" y="286" text-anchor="end" class="mono dim">18s ago</text>
+
+  <!-- Row 4 -->
+  <text x="52" y="314" class="mono cyan">gemini-cli</text>
+  <text x="172" y="314" class="mono white">gemini-2.5-pro</text>
+  <text x="372" y="314" class="mono green">● LIVE</text>
+  <rect x="454" y="304" width="100" height="10" rx="2" fill="#21262d" />
+  <rect x="454" y="304" width="30" height="10" rx="2" fill="#3fb950" />
+  <text x="562" y="314" class="mono green">30%</text>
+  <text x="694" y="314" text-anchor="end" class="mono dim">163.8k/24.6k</text>
+  <text x="786" y="314" text-anchor="end" class="mono bold white">$0.52</text>
+  <text x="884" y="314" text-anchor="end" class="mono dim">32s ago</text>
+
+  <!-- Row 5 -->
+  <text x="52" y="342" class="mono yellow">claude-code</text>
+  <text x="172" y="342" class="mono white">claude-opus-4-6</text>
+  <text x="372" y="342" class="mono dim">○ idle</text>
+  <rect x="454" y="332" width="100" height="10" rx="2" fill="#21262d" />
+  <rect x="454" y="332" width="82" height="10" rx="2" fill="#f85149" />
+  <text x="562" y="342" class="mono red">82%</text>
+  <text x="694" y="342" text-anchor="end" class="mono dim">34.8k/9.60k</text>
+  <text x="786" y="342" text-anchor="end" class="mono bold yellow">$1.65</text>
+  <text x="884" y="342" text-anchor="end" class="mono dim">42m ago</text>
+
+  <!-- Row 6 -->
+  <text x="52" y="370" class="mono blue">proxy:openai</text>
+  <text x="172" y="370" class="mono white">gpt-4.1-mini</text>
+  <text x="372" y="370" class="mono dim">○ idle</text>
+  <rect x="454" y="360" width="100" height="10" rx="2" fill="#21262d" />
+  <rect x="454" y="360" width="8" height="10" rx="2" fill="#3fb950" />
+  <text x="562" y="370" class="mono green">6%</text>
+  <text x="694" y="370" text-anchor="end" class="mono dim">215.0k/38.4k</text>
+  <text x="786" y="370" text-anchor="end" class="mono bold white">$0.16</text>
+  <text x="884" y="370" text-anchor="end" class="mono dim">14h ago</text>
+
+  <!-- Detail Drawer -->
+  <rect x="18" y="404" width="884" height="102" rx="6" class="border" />
+  <rect x="30" y="396" width="248" height="16" fill="#0f141d" />
+  <text x="36" y="408" class="mono bold cyan">Session Details · claude-code</text>
+  <rect x="688" y="396" width="202" height="16" fill="#0f141d" />
+  <text x="694" y="408" class="mono dim">claude:demo-refactor-auth</text>
+
+  <text x="34" y="434" class="mono dim">Project:</text>
+  <text x="104" y="434" class="mono white">~/projects/api-gateway</text>
+  <text x="308" y="434" class="mono dim">Provider:</text>
+  <text x="384" y="434" class="mono white">anthropic</text>
+  <text x="486" y="434" class="mono dim">Requests:</text>
+  <text x="562" y="434" class="mono white">19</text>
+  <text x="614" y="434" class="mono dim">Avg Latency:</text>
+  <text x="716" y="434" class="mono white">1840ms</text>
+
+  <text x="34" y="460" class="mono dim">Context:</text>
+  <text x="104" y="460" class="mono white">132.1k / 200.0k (66.0%)</text>
+  <text x="316" y="460" class="mono dim">Cache Read:</text>
+  <text x="410" y="460" class="mono white">192.4k</text>
+  <text x="492" y="460" class="mono dim">Cache Write:</text>
+  <text x="594" y="460" class="mono white">22.5k</text>
+
+  <text x="34" y="486" class="mono dim">Cost Split:</text>
+  <text x="128" y="486" class="mono white">in $0.15 · out $0.19 · cache $0.14</text>
+  <text x="436" y="486" class="mono bold green">Cache Saved: $0.52</text>
+
+  <!-- Footer Keybinds -->
+  <text x="20" y="534" class="mono">
+    <tspan class="bold cyan">[↑↓]</tspan><tspan class="dim">Nav  </tspan>
+    <tspan class="bold cyan">[↵]</tspan><tspan class="dim">Detail  </tspan>
+    <tspan class="bold cyan">[s]</tspan><tspan class="dim">Sort  </tspan>
+    <tspan class="bold cyan">[f]</tspan><tspan class="dim">Filter  </tspan>
+    <tspan class="bold cyan">[t]</tspan><tspan class="dim">Period  </tspan>
+    <tspan class="bold cyan">[d]</tspan><tspan class="dim">Demo  </tspan>
+    <tspan class="bold cyan">[e]</tspan><tspan class="dim">Export  </tspan>
+    <tspan class="bold cyan">[?]</tspan><tspan class="dim">Help  </tspan>
+    <tspan class="bold cyan">[q]</tspan><tspan class="dim">Quit</tspan>
+  </text>
+</svg>

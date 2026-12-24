@@ -1,0 +1,59 @@
+{
+  "name": "tokentop",
+  "version": "0.1.0",
+  "description": "htop for AI coding agents & local LLMs — real-time terminal monitor for token usage, context windows, and API costs",
+  "type": "module",
+  "bin": {
+    "tokentop": "./bin/tokentop.js"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./pricing": "./src/pricing.js",
+    "./collectors": "./src/collectors/index.js",
+    "./proxy": "./src/proxy.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/tokentop.js",
+    "demo": "node ./bin/tokentop.js --demo",
+    "summary": "node ./bin/tokentop.js summary",
+    "proxy": "node ./bin/tokentop.js proxy",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "cli",
+    "tui",
+    "htop",
+    "tokens",
+    "claude-code",
+    "codex",
+    "gemini-cli",
+    "ollama",
+    "mcp",
+    "ai-agents",
+    "cost-tracker",
+    "developer-tools",
+    "terminal"
+  ],
+  "author": "d12ksbt",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/d12ksbt/tokentop.git"
+  },
+  "bugs": {
+    "url": "https://github.com/d12ksbt/tokentop/issues"
+  },
+  "homepage": "https://github.com/d12ksbt/tokentop#readme"
+}
