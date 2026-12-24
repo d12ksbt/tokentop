@@ -1,10 +1,14 @@
 {
-  "name": "tokentop",
+  "name": "tokentop-cli",
   "version": "0.1.0",
   "description": "htop for AI coding agents & local LLMs — real-time terminal monitor for token usage, context windows, and API costs",
   "type": "module",
   "bin": {
-    "tokentop": "./bin/tokentop.js"
+    "tokentop": "./bin/tokentop.js",
+    "tokentop-cli": "./bin/tokentop.js"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "main": "./src/index.js",
   "exports": {

@@ -44,7 +44,7 @@ OPTIONS
   -h, --help                          Show this help message
 
 EXAMPLES
-  npx tokentop --demo                 Try live dashboard instantly
+  npx tokentop-cli --demo             Try live dashboard instantly
   tokentop --budget 15                Monitor with a $15/day spend alert
   tokentop summary --period today --json
   tokentop proxy --port 4141          Track OpenAI / Anthropic / Gemini API calls

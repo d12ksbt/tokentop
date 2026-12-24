@@ -5,6 +5,7 @@
 **`htop` for AI coding agents & local LLMs — monitor token usage, context windows, and API spend in real time from your terminal.**
 
 [![CI](https://github.com/d12ksbt/tokentop/actions/workflows/ci.yml/badge.svg)](https://github.com/d12ksbt/tokentop/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/tokentop-cli?color=cb3837&logo=npm)](https://www.npmjs.com/package/tokentop-cli)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen?logo=node.js&logoColor=white)](https://nodejs.org)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-blue)](./package.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](./LICENSE)
@@ -32,22 +33,30 @@ Running multiple AI coding agents and local models makes it surprisingly easy to
 
 ## Quick Start
 
-### Try it immediately (with simulated live traffic)
+### Run instantly without installing
+
+```bash
+# Monitor your local AI tools right away
+npx tokentop-cli
+
+# Or preview immediately with simulated live agent traffic
+npx tokentop-cli --demo
+```
+
+### Install globally
+
+```bash
+npm install -g tokentop-cli
+tokentop
+```
+
+### Run from source
 
 ```bash
 git clone https://github.com/d12ksbt/tokentop.git
 cd tokentop
 node ./bin/tokentop.js --demo
 ```
-
-Or install globally from the repo so `tokentop` is available anywhere:
-
-```bash
-npm install -g .
-tokentop
-```
-
-> **Tip:** Once published to npm, anyone can launch it with a single command: `npx tokentop` (or `npx tokentop --demo`).
 
 ---
 
