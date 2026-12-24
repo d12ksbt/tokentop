@@ -28,7 +28,7 @@
     "demo": "node ./bin/tokentop.js --demo",
     "summary": "node ./bin/tokentop.js summary",
     "proxy": "node ./bin/tokentop.js proxy",
-    "test": "node --test test/*.test.js"
+    "test": "node --test"
   },
   "keywords": [
     "ai",
