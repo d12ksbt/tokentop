@@ -200,7 +200,8 @@ npm run demo
 - [ ] Collectors for Cursor, Aider, Cline, and OpenCode local logs
 - [ ] Optional webhook / desktop notification when daily budget is exceeded
 - [ ] `tmux` & Starship prompt compact statusline formatter (`tokentop statusline`)
-- [ ] Homebrew formula & npm package publishing
+- [x] Publish to npm (`tokentop-cli`)
+- [ ] Homebrew formula
 
 ---
 

@@ -4,8 +4,8 @@
   "description": "htop for AI coding agents & local LLMs — real-time terminal monitor for token usage, context windows, and API costs",
   "type": "module",
   "bin": {
-    "tokentop": "./bin/tokentop.js",
-    "tokentop-cli": "./bin/tokentop.js"
+    "tokentop": "bin/tokentop.js",
+    "tokentop-cli": "bin/tokentop.js"
   },
   "publishConfig": {
     "access": "public"
@@ -54,7 +54,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/d12ksbt/tokentop.git"
+    "url": "git+https://github.com/d12ksbt/tokentop.git"
   },
   "bugs": {
     "url": "https://github.com/d12ksbt/tokentop/issues"
